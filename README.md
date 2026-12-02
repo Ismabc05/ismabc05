@@ -31,6 +31,11 @@ Me interesa seguir aprendiendo y crecer como profesional.
 
 ## 📂 Proyectos destacados
 
+### 📌 Nuvé
+Tienda de ropa.
+
+🔗 Repo: https://github.com/Ismabc05/Nuve
+
 ### 📌 Medicitas
 App para citas médicas
 
@@ -41,16 +46,11 @@ Portfolio personal.
 
 🔗 Repo: https://github.com/ismabc05/ismaelbedmar
 
-### 📌 Nuvé
-Tienda de ropa.
-
-🔗 Repo: https://github.com/Ismabc05/Nuve
-
 ---
 
 ## 📈 Actualmente
 
-- 📚 Aprendiendo más sobre NodeJs
+- 📚 Aprendiendo más sobre Testing
 - ⚙️ Mejorando buenas prácticas
 - 🚀 Construyendo proyectos personales
 
