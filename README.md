@@ -25,6 +25,7 @@ Me interesa seguir aprendiendo y crecer como profesional.
 - 🐬 TypeScript
 - 🧩 Git / GitHub
 - 🎨 Responsive Design
+- ✏️ Testing
 
 ---
 
